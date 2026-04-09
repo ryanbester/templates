@@ -1,0 +1,12 @@
+{
+  "name" : "opengl-rectangle",
+  "version-string" : "1.0.0",
+  "builtin-baseline" : "dddca6fa87f177e0678e2545c4b4636a44aa05bd",
+  "dependencies" : [ {
+    "name" : "glad",
+    "version>=" : "0.1.36"
+  }, {
+    "name" : "glfw3",
+    "version>=" : "3.4#1"
+  } ]
+}
